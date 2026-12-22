@@ -75,3 +75,6 @@ Para cambiar el patrón inicial, el tamaño del tablero o el número de generaci
   fibs = 0 : 1 : zipWith (+) fibs (tail fibs)
   ```
 - **Criba de Eratóstenes:** genera la lista infinita de todos los números primos eliminando los múltiplos de cada primo que encuentra.
+
+## Autor
+Marcos Villagómez
